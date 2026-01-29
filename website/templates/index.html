@@ -1,0 +1,14 @@
+<form method="POST">
+    <input type="email" name="email" placeholder="Enter Email" required>
+    <input type="text" name="username" placeholder="Username" required>
+    <button type="submit">Add User</button>
+</form>
+
+<hr>
+
+<h3>Registered Users:</h3>
+<ul>
+    {% for user in users %}
+        <li>{{ user.username }} ({{ user.email }}) - Joined: {{ user.date_created.strftime('%Y-%m-%d') }}</li>
+    {% endfor %}
+</ul>

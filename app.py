@@ -1,13 +1,6 @@
-from flask import Flask
+from website import create_app
 
-# Create the application instance
-app = Flask(__name__)
+app = create_app()
 
-# Define a "route" (the URL path)
-@app.route('/')
-def home():
-    return "<h1>Hello! This is my first Flask app.</h1>"
-
-# Run the app
 if __name__ == "__main__":
     app.run(debug=True)
